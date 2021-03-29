@@ -14,7 +14,7 @@
 * Prestanda: JMeter, JMT för prestanda...
 * Automatisering och deployment, ansible, cs-cloud, annan moln-plattform...
 
-### Vad ska programet innehålla?
+### Vad ska programmet innehålla?
 
 * Chat?
 * Video-chat?
