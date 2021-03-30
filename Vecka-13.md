@@ -2,8 +2,8 @@
 
 ### Hur kan vi dela upp arbetet?
 
-* D0 Project Proposal, Klar senast 2 april 
-* D1 Requirements Specification
+* D0 Project Proposal, Klar senast 2 april. Susanna 
+* D1 Requirements Specification. 
 * D2 Design Document
 * Deployment / D3 Software Release
 * Prototyp
@@ -19,9 +19,9 @@
 ### Vilka tekniker
 
 * React
-* React web app vs React native. Deplyment?
-* Typescript vs Javascript
-* Databas eller ingen databas
+* React web app vs React native. Deployment?
+* Typescript vs Javascript. Typescript
+* Databas eller ingen databas. 
 
 ### Vilka övriga verktyg kan vi använda oss av?
 
