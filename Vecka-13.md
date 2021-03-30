@@ -21,3 +21,13 @@
 * Vilka spel? Charader, Frågesport, Galen panna... 
 * Vinnaren får dricka
 
+### Vilka tekniker
+
+* React
+* React web app vs React native
+* Typescript vs Javascript
+* Databas eller ingen databas
+
+### Möten
+
+* Schemalägga möten Scrum likt
