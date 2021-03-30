@@ -1,7 +1,8 @@
 # Vecka 13
 
 ### Att göra vecka 13
-# Typescript
+
+### Typescript
 * React
 * Titta på linande produkter. Ryggio. Pickolo Piccolo. Drunken pirate.  
 * Google doc 
