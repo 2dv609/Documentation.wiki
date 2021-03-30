@@ -1,5 +1,11 @@
 # Vecka 13
 
+### Att göra vecka 13
+# Typescript
+# React
+# Titta på linande produkter. Ryggio. Pickolo Piccolo. Drunken pirate.  
+# Google doc 
+
 ### Hur kan vi dela upp arbetet?
 
 * D0 Project Proposal, Klar senast 2 april. Susanna 
