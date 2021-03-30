@@ -18,9 +18,9 @@
 
 ### Vad ska programmet innehålla?
 
-* Chat?
-* Video-chat?
-* Vilka spel? Charader, Frågesport, Galen panna... 
+* ~~Chat?~~
+* ~~Video-chat?~~
+* Vilka spel? ~~Charader, Frågesport, Galen panna...~~ Ryggio. Pickolo. Drunken pirate.  
 * Vinnaren får dricka
 
 ### Vilka tekniker
