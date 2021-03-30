@@ -8,12 +8,6 @@
 * Deployment / D3 Software Release
 * Prototyp
 
-### Vilka verktyg kan vi använda oss av?
-
-* Requirement: STS tool från 2dv609...
-* Prestanda: JMeter, JMT för prestanda...
-* Automatisering och deployment, ansible, cs-cloud, annan moln-plattform...
-
 ### Vad ska programmet innehålla?
 
 * Chat?
@@ -27,6 +21,12 @@
 * React web app vs React native
 * Typescript vs Javascript
 * Databas eller ingen databas
+
+### Vilka övriga verktyg kan vi använda oss av?
+
+* Requirement: STS tool från 2dv609...
+* Prestanda: JMeter, JMT för prestanda...
+* Automatisering och deployment, ansible, cs-cloud, annan moln-plattform...
 
 ### Möten
 
