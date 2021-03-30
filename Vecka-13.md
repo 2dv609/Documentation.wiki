@@ -36,6 +36,7 @@
 * Prestanda: JMeter, JMT för prestanda...
 * Automatisering och deployment, ansible, cs-cloud, annan moln-plattform...
 * [Benchmarketing](https://medium.com/@daniellempesis/quick-and-dirty-way-to-benchmark-js-code-19f5da659cb7)
+
 ### Möten
 
 * Schemalägga möten Scrum likt. Måndagar kl 13
