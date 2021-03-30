@@ -5,7 +5,7 @@
 * D0 Project Proposal, Klar senast 2 april 
 * D1 Requirements Specification
 * D2 Design Document
-* D3 Software Release
+* Deployment / D3 Software Release
 * Prototyp
 
 ### Vilka verktyg kan vi använda oss av?
