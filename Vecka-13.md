@@ -7,6 +7,7 @@
 * D2 Design Document
 * Deployment / D3 Software Release
 * Prototyp
+* Testning
 
 ### Vad ska programmet innehålla?
 
@@ -18,7 +19,7 @@
 ### Vilka tekniker
 
 * React
-* React web app vs React native
+* React web app vs React native. Deplyment?
 * Typescript vs Javascript
 * Databas eller ingen databas
 
