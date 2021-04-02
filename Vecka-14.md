@@ -3,16 +3,16 @@
 ### Förslag till feauters/spel som applikationer skall innehåla?
 * Frågor
 * Gissa låtar
-* Gissa två 
 * Frågorna kan läsas upp (blinda/synskadade/lättsynskade/stora grupper)
 * Gissa vilka två kändisar (två ansikten har blivit mixade)
 * ...
 
 ### Stakeholders
-* Prima   
+* Primary stakeholders: Developer, User of the program
+* Secondary stakeholders: Regulators and laws, GDPR cookies management...     
 
 ### Dela upp arbetet
-
+* Utveckla prototyp
 * Server och client
 * Bestämma ett API som clienten kan använda
 * Postman testa API call 
