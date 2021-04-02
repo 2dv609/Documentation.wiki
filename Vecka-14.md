@@ -1,5 +1,16 @@
 # Vecka 14
 
+### Förslag till feauters/spel som applikationer skall innehåla?
+* Frågor
+* Gissa låtar
+* Gissa två 
+* Frågorna kan läsas upp (blinda/synskadade/lättsynskade/stora grupper)
+* Gissa vilka två kändisar (två ansikten har blivit mixade)
+* ...
+
+### Stakeholders
+* Prima   
+
 ### Dela upp arbetet
 
 * Server och client
