@@ -15,7 +15,7 @@
 ### Dela upp arbetet
 * Utveckla prototyp
 * Server och client
-* Bestämma ett API som clienten kan använda
+* Bestämma ett API som klienten kan använda
 * Postman testa API call 
 * Sätta upp någon form av pipe line som skriker till om något API failar
 * Deployment cs-cloud (Få igång maskineriet tidigt kan vara någon anna liknande produkt som man testar att deploya).
