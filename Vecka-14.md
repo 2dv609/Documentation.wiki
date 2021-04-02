@@ -16,6 +16,10 @@
 * Server och client
 * Bestämma ett API som clienten kan använda
 * Postman testa API call 
+
+### Generella riktlinjer att föla
+* (WCAG WEb content Accessibility Guidelines)[https://www.w3.org/WAI/standards-guidelines/wcag/]
+* (WSTG Web Secutity Testing Guidelines)[https://owasp.org/www-project-web-security-testing-guide/stable/]  
 * Sätta upp någon form av pipe line som skriker till om något API failar
 * Deployment cs-cloud (Få igång maskineriet tidigt kan vara någon anna liknande produkt som man testar att deploya).
 * Vem skall ansvara för "Requirement document"
