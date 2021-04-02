@@ -1,15 +1,16 @@
 # Vecka 14
 
-### Förslag till feauters/spel som applikationer skall innehåla?
-* Frågor
-* Gissa låtar
-* Frågorna kan läsas upp (blinda/synskadade/lättsynskade/stora grupper)
-* Gissa vilka två kändisar (två ansikten har blivit mixade)
+### Förslag till spel moduler och feauters som applikationer kan innehåla?
+* Module: Frågor
+* Module: Personliga frågor, användaren skapar sinna egna  frågor (mer persoligt regestrering kansk behövs och frågorna spars i en databas). 
+* Module: Gissa låtar
+* Feauter/Requirement: Frågorna kan läsas upp (blinda/synskadade/lättsynskade/stora grupper)
+* Module: Gissa vilka två kändisar (två ansikten har blivit mixade)
 * ...
 
 ### Stakeholders
-* Primary stakeholders: Developer, Users of the program, framtida investerare, ...
-* Secondary stakeholders: Regulators and laws, GDPR cookies, management, ...     
+* Primary/Key stakeholders: Developer, Users of the program, framtida investerare, ...
+* Secondary/Third-party stakeholders: Regulators and laws, GDPR, cookies management, ...     
 
 ### Dela upp arbetet
 * Utveckla prototyp
