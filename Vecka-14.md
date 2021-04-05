@@ -15,9 +15,8 @@
 * Vem skall ansvara för "Requirement document"
   * System requirements
   * System interfaces
-* Utveckla prototyp
-* Server och client
-* Deployment cs-cloud (Få igång maskineriet tidigt kan vara någon anna liknande produkt som man testar att deploya).
+* Utveckla prototyp, server och client
+* Deployment cs-cloud (Få igång maskineriet tidigt kan vara någon annan liknande produkt som man testar att deploya).
 
 ### Generella riktlinjer att föla
 * [WCAG Web content Accessibility Guidelines](https://www.w3.org/WAI/standards-guidelines/wcag/)
