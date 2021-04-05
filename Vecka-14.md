@@ -4,6 +4,10 @@
 * 
 
 ### Förslag till spel moduler och feauters som applikationer kan innehåla?
+* Basfunktioner
+  * Spelarna skriver in sina spelnamn
+  * Spelarna kan välja vilken modul dom vill spela
+  * Vem avgör vem som har vunnit? 
 * Picolo liknande moduler. Knasiga/knäppa/roliga frågor 
 * Module: Frågor [Trivia API](https://opentdb.com/api_config.php) 
 * Module: Personliga frågor, användaren skapar sinna egna  frågor (mer persoligt regestrering behövs och frågorna kan sparas i en databas). 
