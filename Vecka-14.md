@@ -1,6 +1,7 @@
 # Vecka 14
 
 ### Förslag till spel moduler och feauters som applikationer kan innehåla?
+* Picolo liknande moduler. Knasiga/knäppa/roliga frågor 
 * Module: Frågor [Trivia API](https://opentdb.com/api_config.php) 
 * Module: Personliga frågor, användaren skapar sinna egna  frågor (mer persoligt regestrering behövs och frågorna kan sparas i en databas). 
 * Module: Gissa låtar
