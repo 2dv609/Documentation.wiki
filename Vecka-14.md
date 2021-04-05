@@ -4,7 +4,7 @@
 * Module: Frågor [Trivia API](https://opentdb.com/api_config.php) 
 * Module: Personliga frågor, användaren skapar sinna egna  frågor (mer persoligt regestrering behövs och frågorna kan sparas i en databas). 
 * Module: Gissa låtar
-* Feauter/Requirement: Frågorna kan läsas upp (blinda/synskadade/lättsynskade/stora grupper)
+* Feauter/Requirement: Frågorna kan läsas upp (blinda/synskadade/lättsynskade/stora grupper) [Text-to-Speech API](https://rapidapi.com/voicerss/api/text-to-speech-1)
 * ...
 
 ### Stakeholders?
