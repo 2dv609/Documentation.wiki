@@ -23,7 +23,7 @@
 * Vem skall ansvara för "Requirement document"
   * System requirements
   * System interfaces
-  * Business/Domain rules, Deltagar regler, Generella spelregler, Generella web rekommendationer, Generella rekommendationer gällande alkohol   
+  * Business/Domain rules, Deltagar regler, Generella spelregler, Web regler/rekommendationer, Rekommendationer/regler gällande alkohol   
   * Performance modelling [MARTE](https://www.omg.org/omgmarte/)
 * Utveckla prototyp, server och client
 * Deployment cs-cloud "Moitvate "why" and "how" in Requirement Document "(Få igång maskineriet tidigt för att sedan lägga på mer och mer funktionalitet).
