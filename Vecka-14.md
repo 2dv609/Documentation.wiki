@@ -13,13 +13,12 @@
 * Secondary/Third-party stakeholders: Regulators and laws, GDPR, cookies management, ...     
 
 ### Dela upp arbetet
+* Vem skall ansvara för "Requirement document"
+  * System requirements
+  * System interfaces
 * Utveckla prototyp
 * Server och client
-* Bestämma ett API som klienten kan använda
-* Postman testa API call 
-* Sätta upp någon form av pipe line som skriker till om något API failar
 * Deployment cs-cloud (Få igång maskineriet tidigt kan vara någon anna liknande produkt som man testar att deploya).
-* Vem skall ansvara för "Requirement document"
 
 ### Generella riktlinjer att föla
 * [WCAG Web content Accessibility Guidelines](https://www.w3.org/WAI/standards-guidelines/wcag/)
