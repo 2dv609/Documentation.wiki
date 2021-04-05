@@ -1,4 +1,4 @@
-# Vecko möten
+# Vecko möten, måndagar kl 13 slack
 
 * [Vecka 13](https://github.com/2dv609/Documentation/wiki/Vecka-13)
 * [Vecka 14](https://github.com/2dv609/Documentation/wiki/Vecka-14)
