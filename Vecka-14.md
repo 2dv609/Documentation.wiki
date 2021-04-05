@@ -1,11 +1,10 @@
 # Vecka 14
 
 ### Förslag till spel moduler och feauters som applikationer kan innehåla?
-* Module: Frågor
-* Module: Personliga frågor, användaren skapar sinna egna  frågor (mer persoligt regestrering kansk behövs och frågorna spars i en databas). 
+* Module: Frågor [Trivia API](https://opentdb.com/api_config.php) 
+* Module: Personliga frågor, användaren skapar sinna egna  frågor (mer persoligt regestrering behövs och frågorna kan sparas i en databas). 
 * Module: Gissa låtar
 * Feauter/Requirement: Frågorna kan läsas upp (blinda/synskadade/lättsynskade/stora grupper)
-* Module: Gissa vilka två kändisar (två ansikten har blivit mixade)
 * ...
 
 ### Stakeholders?
