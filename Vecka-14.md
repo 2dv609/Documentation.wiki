@@ -1,5 +1,8 @@
 # Vecka 14
 
+### Att göra vecka 14
+* 
+
 ### Förslag till spel moduler och feauters som applikationer kan innehåla?
 * Picolo liknande moduler. Knasiga/knäppa/roliga frågor 
 * Module: Frågor [Trivia API](https://opentdb.com/api_config.php) 
