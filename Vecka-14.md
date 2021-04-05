@@ -19,8 +19,9 @@
 * Vem skall ansvara för "Requirement document"
   * System requirements
   * System interfaces
+  * Performance modelling [MARTE](https://www.omg.org/omgmarte/)
 * Utveckla prototyp, server och client
-* Deployment cs-cloud (Få igång maskineriet tidigt kan vara någon annan liknande produkt som man testar att deploya).
+* Deployment cs-cloud "Moitvate "why" and "how" in Requirement Document "(Få igång maskineriet tidigt för att sedan lägga på mer och mer funktionalitet).
 
 ### Generella riktlinjer att föla
 * [WCAG Web content Accessibility Guidelines](https://www.w3.org/WAI/standards-guidelines/wcag/)
