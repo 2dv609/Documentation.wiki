@@ -2,6 +2,7 @@
 
 ### Att göra vecka 14
 * DO Q&A kl. 10:15 
+* Jobba med issues  
 
 ### Förslag till spel moduler och feauters som applikationer kan innehåla?
 * Basfunktioner
