@@ -32,3 +32,7 @@
 * [WCAG Web content Accessibility Guidelines](https://www.w3.org/WAI/standards-guidelines/wcag/)
 * [WSTG Web Security Testing Guidelines](https://owasp.org/www-project-web-security-testing-guide/stable/)  
 
+
+### Bilder
+![Simpelt förslag](https://github.com/2dv609/Documentation/blob/main/Untitled%20Diagram.png)
+
