@@ -10,7 +10,7 @@
 ### 4 Requirement Document 
 * Agile approach kan lägga tillsaker senare och göra mindre ändringar. Försöka fastställa core requirements, constraints, use-cases, mm.
 * Part 2. Requirement standard mall, requirement analysis, requirement validation.
-* Part 3. System interface
+* Part 3. System interfaces. GUI look and navigation. and External API Trivia.
 * Part 4. Business/Domain Rules. 
 * Part 5 constraints. Node 14. Yarn eller npm. Testing framework Mocha.
 * Part 6 Use cases
