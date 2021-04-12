@@ -1,10 +1,11 @@
 # Vecka 15
 
-### Fortsätta med protyper
+### 1 Fortsätta med protyper
 
-### Backend
+### 2 Backend
+* Hur har vi tänk oss att spara data 
 
-### Requirement Document
+### 3 Requirement Document
 * Part 2. Requirement standard mall, requirement analysis, requirement validation.
 * Part 3. System interface
 * Part 5 constraints. Node 14. Yarn eller npm. Testing framework Mocha.
