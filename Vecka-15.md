@@ -12,12 +12,13 @@
 * Part 6 Use cases
   * Start a Game
   * Enter Game participants
-  * Choose game/games to play 
-  * Play Party
-  * Play Spin the Wheel
-  * Play Trivia
+  * Choose game/games to play (subflow chosse game settings)
+  * Play the Game 
+    * Play Party
+    * Play Spin the Wheel
+    * Play Trivia
   * Change game participants
-  * Quit a game
+  * Start a new Game / Quit the game 
 * Part 7 Queuing Network Modeling. 
   * Deployment arkitektur   
   
