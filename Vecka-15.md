@@ -15,9 +15,9 @@
   * Enter Game participants
   * Choose game/games to play (subflow chosse game settings)
   * Play the Game 
-    * Play Party
-    * Play Spin the Wheel
-    * Play Trivia
+    * Play Party (alternative flow)
+    * Play Spin the Wheel (alternative flow)
+    * Play Trivia (alternative flow)
   * Change game participants (subflow in Play the game?) 
   * Change Game / Start a new Game / Quit the game (subflow in Play the game?) 
 * Part 7 Queuing Network Modeling. 
