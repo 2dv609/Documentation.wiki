@@ -2,10 +2,12 @@
 
 ### 1 Fortsätta med protyper
 
-### 2 Backend
+### 2 Refine DO
+
+### 3 Backend
 * Hur har vi tänk oss att spara data 
 
-### 3 Requirement Document 
+### 4 Requirement Document 
 * Agile approach kan lägga tillsaker senare och göra mindre ändringar. Försöka fastställa core requirements, constraints, use-cases, mm.
 * Part 2. Requirement standard mall, requirement analysis, requirement validation.
 * Part 3. System interface
