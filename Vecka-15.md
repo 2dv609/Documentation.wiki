@@ -21,5 +21,6 @@
   * Change game participants (subflow in Play the game?) 
   * Change Game / Start a new Game / Quit the game (subflow in Play the game?) 
 * Part 7 Queuing Network Modeling. 
-  * Deployment arkitektur   
+  * [Model](https://github.com/2dv609/Documentation/blob/main/qnm.png)
+     
   
