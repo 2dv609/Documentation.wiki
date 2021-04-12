@@ -8,6 +8,7 @@
 ### 3 Requirement Document
 * Part 2. Requirement standard mall, requirement analysis, requirement validation.
 * Part 3. System interface
+* Part 4. Business/Domain Rules. 
 * Part 5 constraints. Node 14. Yarn eller npm. Testing framework Mocha.
 * Part 6 Use cases
   * Start a Game
@@ -17,8 +18,8 @@
     * Play Party
     * Play Spin the Wheel
     * Play Trivia
-  * Change game participants
-  * Start a new Game / Quit the game 
+  * Change game participants (subflow in Play the game?) 
+  * Change Game / Start a new Game / Quit the game (subflow in Play the game?) 
 * Part 7 Queuing Network Modeling. 
   * Deployment arkitektur   
   
