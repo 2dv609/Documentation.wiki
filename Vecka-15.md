@@ -5,7 +5,8 @@
 ### 2 Backend
 * Hur har vi tänk oss att spara data 
 
-### 3 Requirement Document
+### 3 Requirement Document 
+* Agile approach kan lägga tillsaker senare och göra mindre ändringar. Försöka fastställa core requirements, constraints, use-cases, mm.
 * Part 2. Requirement standard mall, requirement analysis, requirement validation.
 * Part 3. System interface
 * Part 4. Business/Domain Rules. 
