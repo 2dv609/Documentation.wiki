@@ -10,8 +10,8 @@
 
 ### Prototyper
 
-* Fortsätta arbet prototyperna. 
+* Fortsätta arbeta med prototyperna. 
 
 * Ha D1 och D2 i beräkning när man implementerar funktionalitet
 
-* Github stämma överens med requirement dokumentet?
+* Github Kanban-board vs requirement dokumentet?
