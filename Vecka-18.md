@@ -10,3 +10,8 @@
 * vecka 19
 * vecka 20
 * vecka 21, deadline för software release 28 maj  
+
+### Game event innehåll
+
+* Alla skriver 5 party event under veckan
+* Alla skriver 5 trivia event (4 moduler?) 
