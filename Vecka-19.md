@@ -3,6 +3,7 @@
 ### Bugs
 
 * Docker skapar volymer
+* Trivia två gånger i rad
 
 ### Vilka requierment har vi kvar?
 * Pausa spelare, 
