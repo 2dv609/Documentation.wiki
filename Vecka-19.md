@@ -4,6 +4,10 @@
 
 * Docker skapar volymer
 
+### Vilka requierment har vi kvar?
+* Pausa spelare, 
+* Inkludera/exkludera spelmoduler...
+
 ### Planera 3 sista veckona vecka 19-21
 
 * vecka 19 Klargöra Design, Refactoring av clienten
