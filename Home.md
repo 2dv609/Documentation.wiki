@@ -6,6 +6,7 @@
 * [Vecka 16](https://github.com/2dv609/Documentation/wiki/Vecka-16)
 * [Vecka 17](https://github.com/2dv609/Documentation/wiki/Vecka-17)
 * [Vecka 18](https://github.com/2dv609/Documentation/wiki/Vecka-18)
+* [Vecka 19](https://github.com/2dv609/Documentation/wiki/Vecka-19)
 * [...](https://github.com/2dv609/Documentation/wiki/Home)
 
 ### Scrum
