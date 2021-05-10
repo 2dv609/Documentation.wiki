@@ -4,10 +4,13 @@
 
 * Docker skapar volymer
 * Trivia två gånger i rad
+* Inte två spel samtidigt 
+* I produktion spin the wheel doc
 
 ### Vilka requierment har vi kvar?
 * Pausa spelare, 
 * Inkludera/exkludera spelmoduler...
+* Inkludera/ 
 
 ### Planera 3 sista veckona vecka 19-21
 
