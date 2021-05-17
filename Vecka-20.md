@@ -11,6 +11,6 @@
 ### Prioritering
 * ... 
 
-### Planera 2 sista veckona vecka 19-21
+### Planera 2 sista veckona vecka 20-21
 
 * ...  
